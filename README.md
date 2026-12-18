@@ -18,5 +18,5 @@ Cycles through Red (5s) → Yellow (2s) → Green (5s) continuously using GPIO o
 | Green  | GPIO 5    |
 
 ## Part of
-[EC Simplified](https://youtube.com/@ec-simplified) — ESP32 beginner series
+[EC Simplified](https://www.youtube.com/@ECSimplifiedKannada) — ESP32 beginner series
 
